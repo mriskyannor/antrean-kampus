@@ -19,3 +19,4 @@ Belum tersedia.
 3. Setiap perubahan harus melalui commit.
 4. Sinkronisasi dilakukan melalui GitHub.
 | muhammad rifani | 240131075 | rifani-rtn | Anggota |
+| Imanudin | 240131040 | imanudin412-ux | Anggota |
