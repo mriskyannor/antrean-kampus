@@ -3,7 +3,7 @@
 Proyek: Layanan Antrean Kampus
 
 Anggota:
-- M. Riskyannor: Anggota
+- M. Riskyannor: Ketua
 
 Pembagian tugas:
 - Pengelolaan repository GitHub.

@@ -8,7 +8,7 @@ Aplikasi Layanan Antrean Kampus merupakan proyek praktikum TI3510 Dasar-Dasar De
 
 | Nama | NIM | GitHub | Peran |
 |---|---|---|---|
-| M. Riskyannor | 240131052 | mriskyannor | Anggota |
+| M. Riskyannor | 240131052 | mriskyannor | Ketua |
 
 ## Petunjuk Menjalankan
 Belum tersedia.
