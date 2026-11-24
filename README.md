@@ -18,3 +18,4 @@ Belum tersedia.
 2. Setiap anggota menggunakan identitas Git sendiri.
 3. Setiap perubahan harus melalui commit.
 4. Sinkronisasi dilakukan melalui GitHub.
+| muhammad rifani | 240131075 | rifani-rtn | Anggota |
