@@ -21,3 +21,4 @@ Belum tersedia.
 | muhammad rifani | 240131075 | rifani-rtn | Anggota |
 | Imanudin | 240131040 | imanudin412-ux | Anggota |
 | Muhammad asbaha hipzan | 240131169 | asbahayamasita-svg | Anggota |
+| Muhammad Ferdi Rahman | 240131065 | muhammadferdirahman | Anggota |
